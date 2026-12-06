@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="IT Zone X - سەرچاوەیەکی مۆدێرن بۆ تەکنەلۆژیا، فێربوونی IT و خزمەتگوزاری دیجیتاڵی">
+<title>IT Zone X | جیهانی تەکنەلۆژیا</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#080d18;--panel:#101a2b;--panel2:#142238;--text:#edf4ff;--muted:#9aabc4;--cyan:#35d5e8;--blue:#557bff;--line:#24334b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:'Noto Sans Arabic',Tahoma,sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080d18eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;direction:ltr;font-size:21px;letter-spacing:.4px}.logo{width:39px;height:39px;border-radius:12px;background:linear-gradient(135deg,var(--cyan),var(--blue));display:grid;place-items:center;color:#07101c;font-weight:900}.brand span:last-child{color:var(--cyan)}nav{display:flex;gap:25px;color:#c4d0e2;font-size:14px}nav a:hover{color:var(--cyan)}.navbtn,.btn{border:0;border-radius:12px;padding:11px 18px;background:linear-gradient(110deg,var(--cyan),#7a9cff);color:#07101c;font-weight:800;cursor:pointer;font-family:inherit}
+.hero{padding:92px 0 72px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:#315cff22;filter:blur(90px);top:-180px;left:-80px}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--cyan);background:#35d5e812;border:1px solid #35d5e833;padding:6px 13px;border-radius:30px;font-size:13px}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.35;margin:18px 0}.gradient{background:linear-gradient(90deg,var(--cyan),#91aaff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:17px;max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn.secondary{background:#17243a;color:var(--text);border:1px solid var(--line)}.visual{min-height:330px;border:1px solid #2b4264;border-radius:28px;background:radial-gradient(circle at 50% 45%,#244b74 0,#13243b 42%,#0d1728 75%);display:grid;place-items:center;position:relative;box-shadow:0 25px 80px #0005}.chip{width:170px;height:170px;border:2px solid #5ce4f2;border-radius:35px;transform:rotate(45deg);display:grid;place-items:center;box-shadow:0 0 45px #35d5e855}.chip b{transform:rotate(-45deg);font-size:42px;color:var(--cyan)}.float{position:absolute;background:#0b1526;border:1px solid #344a68;border-radius:13px;padding:9px 13px;color:#d9eaff;font-size:13px}.f1{top:35px;right:25px}.f2{bottom:35px;left:25px}
+section{padding:66px 0}.section-head{text-align:center;margin-bottom:34px}.section-head h2{font-size:30px;margin:0 0 8px}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,var(--panel),#0d1625);border:1px solid var(--line);border-radius:18px;padding:24px;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#35d5e877}.ico{width:48px;height:48px;border-radius:14px;background:#35d5e81b;display:grid;place-items:center;font-size:23px;margin-bottom:14px}.card h3{margin:0 0 7px}.card p{color:var(--muted);font-size:14px;margin:0}.tag{display:inline-block;color:var(--cyan);font-size:12px;margin-top:15px}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:34px}.feature h2{font-size:28px;margin:0 0 10px}.feature p{color:var(--muted)}.feature-art{min-height:220px;border-radius:18px;background:linear-gradient(135deg,#173454,#17213e);display:grid;place-items:center;font-size:68px}
+.article{display:flex;flex-direction:column;min-height:220px}.article small{color:var(--cyan)}.article h3{margin:12px 0}.article a{margin-top:auto;color:var(--cyan);font-size:14px}
+.cta{background:linear-gradient(110deg,#123b55,#1b2d55);border:1px solid #315274;border-radius:24px;padding:36px;text-align:center}.cta h2{margin:0 0 8px;font-size:28px}.cta p{color:#c2d2e8;margin:0 0 20px}
+footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.social{display:flex;gap:16px}
+@media(max-width:800px){nav{display:none}.hero-grid,.feature{grid-template-columns:1fr}.visual{min-height:260px}.cards{grid-template-columns:1fr 1fr}.hero{padding-top:60px}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.navbtn{padding:9px 12px}.hero p{font-size:15px}.feature{padding:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo">X</span><span>IT ZONE <span>X</span></span></a>
+<nav><a href="#home">سەرەتا</a><a href="#services">خزمەتگوزارییەکان</a><a href="#learn">فێربوون</a><a href="#articles">بابەتەکان</a><a href="#about">دەربارە</a></nav>
+<a class="navbtn" href="#contact">پەیوەندیمان پێوە بکە</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><span class="eyebrow">✦ جیهانی تەکنەلۆژیا لێرە دەست پێدەکات</span>
+<h1>داهاتووی دیجیتاڵی<br><span class="gradient">لەگەڵ IT Zone X</span></h1>
+<p>سەرچاوەیەکی مۆدێرن بۆ فێربوونی تەکنەلۆژیا، زانیارییە نوێکانی IT، ئامرازە دیجیتاڵییەکان و چارەسەری کێشە تەکنیکییەکان.</p>
+<div class="actions"><a class="btn" href="#services">خزمەتگوزارییەکان ببینە</a><a class="btn secondary" href="#articles">نوێترین بابەتەکان</a></div></div>
+<div class="visual"><div class="chip"><b>IT</b></div><span class="float f1">⚡ Technology</span><span class="float f2">⌘ Digital Skills</span></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><h2>چی پێشکەش دەکەین؟</h2><p>هەموو ئەوەی بۆ گەشەکردنت لە بواری تەکنەلۆژیا پێویستتە</p></div>
+<div class="cards">
+<div class="card"><div class="ico">💻</div><h3>فێربوونی IT</h3><p>وانە و ڕێنمایییە سادە و ڕوونەکان بۆ فێربوونی کۆمپیوتەر، تۆڕ و بەرنامەسازی.</p><span class="tag">Learn • Practice • Grow</span></div>
+<div class="card"><div class="ico">🌐</div><h3>گەشەپێدانی وێب</h3><p>فێربوونی HTML، CSS، JavaScript و دروستکردنی وێبسایت و وێب ئەپ.</p><span class="tag">Web Development</span></div>
+<div class="card"><div class="ico">🤖</div><h3>زیرەکی دەستکرد</h3><p>ناسینی AI، ئامرازە بەسوودەکان و چۆنیەتی بەکارهێنانیان لە کار و خوێندن.</p><span class="tag">Artificial Intelligence</span></div>
+<div class="card"><div class="ico">🛡️</div><h3>پاراستنی دیجیتاڵی</h3><p>بنەماکانی سایبەر سیکیوریتی، پاراستنی هەژمار و هۆشیاری لە مەترسییەکان.</p><span class="tag">Cyber Security</span></div>
+<div class="card"><div class="ico">🖧</div><h3>تۆڕ و نێتوۆرک</h3><p>ڕێنمایی بۆ بنەماکانی Networking، IP، Router و Cisco Packet Tracer.</p><span class="tag">Networking</span></div>
+<div class="card"><div class="ico">🧰</div><h3>ئامرازە دیجیتاڵییەکان</h3><p>ناسینی ئەپ و ماڵپەڕە بەسوودەکان بۆ خێراکردنی کار و چارەسەرکردنی کێشەکان.</p><span class="tag">Digital Tools</span></div>
+</div></div></section>
+<section id="learn"><div class="wrap"><div class="feature"><div><span class="eyebrow">ڕێگایەکی ئاسان بۆ فێربوون</span><h2>هەنگاو بە هەنگاو، لە سفرەوە تا شارەزایی</h2><p>بابەتە تەکنیکییەکان بە زمانی کوردی و بە نموونەی کرداری فێربە. ئامانجمان ئەوەیە تەکنەلۆژیا بۆ هەمووان ئاسان بێت.</p><a class="btn" href="#articles">دەست پێ بکە</a></div><div class="feature-art">👨‍💻</div></div></div></section>
+<section id="articles"><div class="wrap"><div class="section-head"><h2>بابەتەکانی IT</h2><p>چەند بابەتێکی پێشنیارکراو بۆ دەستپێکردن</p></div><div class="cards">
+<div class="card article"><small>بەرنامەسازی</small><h3>HTML و CSS چییە و چۆن وێبسایت دروست دەکەین؟</h3><p>ناسینی بنەماکانی دروستکردنی پەڕەی وێب.</p><a href="#contact">زیاتر بخوێنەوە ←</a></div>
+<div class="card article"><small>تۆڕ</small><h3>IP Address چییە؟</h3><p>ڕوونکردنەوەی ناونیشانی IP بە نموونەیەکی سادە.</p><a href="#contact">زیاتر بخوێنەوە ←</a></div>
+<div class="card article"><small>AI</small><h3>چۆن AI یارمەتیمان دەدات؟</h3><p>چەند ئامرازێکی زیرەکی دەستکرد بۆ خوێندن و کار.</p><a href="#contact">زیاتر بخوێنەوە ←</a></div>
+</div></div></section>
+<section id="about"><div class="wrap"><div class="section-head"><h2>دەربارەی IT Zone X</h2><p>تەکنەلۆژیا بە زمانی ئاسان، بۆ هەمووان</p></div><div class="cta"><h2>ئامادەیت فێری شتی نوێ ببیت؟</h2><p>لەگەڵ IT Zone X بەردەوام بە، زانیارییەکانت نوێ بکەرەوە و تواناکانت پەرە پێبدە.</p><a class="btn" href="#contact">پەیوەندی بکە</a></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><h2>پەیوەندیمان پێوە بکە</h2><p>پرسیار، پێشنیار یان داواکارییەکت هەیە؟</p></div><div class="cta"><h2>IT ZONE X</h2><p>شوێنمان بکە لە تۆڕە کۆمەڵایەتییەکان بۆ بینینی نوێترین بابەت و ڕێنماییەکان.</p><a class="btn" href="mailto:hello@itzonex.example">نامەمان بۆ بنێرە</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 IT Zone X — هەموو مافەکان پارێزراون.</span><span>دروستکراوە بە ❤️ بۆ جیهانی تەکنەلۆژیا</span></div></footer>
+</body></html>
